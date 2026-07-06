@@ -1,0 +1,1 @@
+Open-source marketing playbook — merged into the gingiris-skills monorepo. Grab it with npx skills or ClawHub

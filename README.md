@@ -14,4 +14,4 @@ npx skills add Gingiris-1031/gingiris-skills        # everything
 clawhub install open-source-marketing-playbook      # this playbook
 ```
 
-Released under MIT-0. Credit: [Gingiris](https://clawhub.ai/user/gingiris) (@WeiYipei)
+Released under MIT-0. Credit: [Gingiris](https://clawhub.ai/gingiris-1031) (@WeiYipei)
